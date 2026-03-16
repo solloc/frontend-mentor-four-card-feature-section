@@ -11,10 +11,98 @@
 --color-grey-500: hsl(234, 12%, 34%);
 --color-grey-400: hsl(212, 6%, 44%);
 --color-white: hsl(0, 0%, 100%);
+--color-background: #FAFAFA;
 
 font-size: 15px;
 font-family: Poppins, Verdana, Geneva, Tahoma, sans-serif;
 }
+
+body {
+    background-color: var(--color-background);
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+.introduction {
+    text-align: center;
+    margin-bottom: 2rem;
+
+    h1 {
+        font-weight: 200;
+        font-size: 1.6rem;
+        margin-block-end: 0;
+        color: var(--color-grey-500)
+    }
+
+    h2 {
+        font-size: 1.6rem;
+        font-weight: 600;
+        margin-block-start: 0;
+    }
+
+    p {
+        font-size: 1rem;
+        color: var(--color-grey-500);
+    }
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--color-white);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0rem 1rem 1rem -1rem var(--color-grey-400);
+    border-radius: 0.5rem;
+    border-top: 4px solid;
+
+    h2 {
+        margin: 0;
+        color: var(--color-grey-500)
+    }
+
+    p {
+        color: var(--color-grey-400)
+    }
+
+    img {
+        width: 64px;
+        align-self: flex-end;
+    }
+}
+
+/* --color-red: hsl(0, 78%, 62%);
+--color-cyan: hsl(180, 62%, 55%);
+--color-orange: hsl(34, 97%, 64%);
+--color-blue: hsl(212, 86%, 64%); */
+
+.accent-red {
+    border-color: var(--color-red);
+}
+
+.accent-cyan {
+    border-color: var(--color-cyan);
+}
+
+.accent-orange {
+    border-color: var(--color-orange);
+}
+
+.accent-blue {
+    border-color: var(--color-blue)
+}
+
+
 
 .attribution { 
     font-size: 11px; 
